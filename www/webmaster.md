@@ -122,9 +122,13 @@ I can tell that Video Games are what I grew up with since my dad also played vid
 
 Nowadays, though, I don't find myself obsessed with playing video games as much as I was before. Not so sure if it's because I'm getting old, or if I just have more things to do.
 
+## My Laptop
+
+I use **MacBook Air 13" M5**. It's my first MacBook and my first laptop I've ever bought. I love it so far; the trackpad and keyboard feel so nice to use that I don't even need external mouse or keyboard, and it's incredibly fast compared to my over-7-year-old PC. This sets my first experience with MacOS and applications circling around it as well. I even wrote [a blog post talking about it and the reason why I bought it](/blog/my-first-macbook) too.
+
 ## My PC
 
-Copied from my older website and also [osu! profile page](https://osu.ppy.sh/users/17144141), here is the specification of my PC. Although it's pretty old, it's still pretty good for my daily usage and games:
+Copied from my older website and also [osu! profile page](https://osu.ppy.sh/users/17144141), here is the specification of my PC. Although it's pretty old, and I don't use it as much as before, it's still pretty good for my daily usage and games:
 
 - **CPU:** Intel Core i5-8400
 - **Motherboard:** ASUS PRIME B360-PLUS
