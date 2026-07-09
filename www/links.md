@@ -1,5 +1,7 @@
 ---
 title: Links
+date: Git Created
+showTime: true
 ---
 
 This is the **Links** page. Websites and articles found in the world *wild* web that I like are listed here.
