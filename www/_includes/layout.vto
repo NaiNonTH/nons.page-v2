@@ -57,9 +57,13 @@
 
 				{{ if showTime }}
 					<p class="shh">
-                        <time datetime="{{ date }}">{{ date |> date('HUMAN_DATE') }}</time>
-				        {{ if mtime }}
-				        	— <i>last updated at <time datetime="{{ mtime.iso }}">{{ mtime.hrText }}</time></i>
+				        {{ if mtime && showTime === 'modified' }}
+				        	<i>Last updated at <time datetime="{{ mtime.iso }}">{{ mtime.hrText }}</time></i>
+						{{ else }}
+							<time datetime="{{ date }}">{{ date |> date('HUMAN_DATE') }}</time>
+							{{ if mtime }}
+								— <i>last updated at <time datetime="{{ mtime.iso }}">{{ mtime.hrText }}</time></i>
+							{{ /if }}
 				        {{ /if }}
                     </p>
 				{{ /if }}
