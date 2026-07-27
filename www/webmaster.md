@@ -133,7 +133,8 @@ Copied from my older website and also [osu! profile page](https://osu.ppy.sh/use
 
 - **CPU:** Intel Core i5-8400
 - **Motherboard:** ASUS PRIME B360-PLUS
-- **RAM:** Kingston HyperX FURY 16GB/2666 DDR4 Dual-channel
+- **RAM:** Kingston HyperX FURY ~~16GB/2666 DDR4 Dual-channel~~
+  - One of the stick broke and now I only have 8GB left. And consider how bloated Windows 11 is, I'm cooked.
 - **GPU:** ASUS ROG STRIX GeForce GTX 1060 (6GB) GAMING
 - **HDD:** WD Black 1TB
 - **SSD:**
