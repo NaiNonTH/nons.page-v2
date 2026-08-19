@@ -87,18 +87,21 @@ site.use(
     },
   }),
 );
-site.use(cacheBusting({
-  attribute: 'rel="stylesheet"',
-  hashLength: 8,
-}));
-site.use(cacheBusting({
-  attribute: 'rel="shortcut icon"',
-  hashLength: 8,
-}));
-site.use(cacheBusting({
-  attribute: "cb",
-  hashLength: 8,
-}));
+
+if (Deno.env.get('LUME_LIVE_RELOAD') !== 'true') {
+  site.use(cacheBusting({
+    attribute: 'rel="stylesheet"',
+    hashLength: 8,
+  }));
+  site.use(cacheBusting({
+    attribute: 'rel="shortcut icon"',
+    hashLength: 8,
+  }));
+  site.use(cacheBusting({
+    attribute: "cb",
+    hashLength: 8,
+  }));
+}
 site.use(validate_html());
 
 site.preprocess([".html"], async (pages) => {
