@@ -16,6 +16,7 @@ import icons from "lume/plugins/icons.ts";
 
 import cacheBusting from "https://cdn.jsdelivr.net/gh/lumeland/experimental-plugins@15362c4/cache_busting/mod.ts";
 
+import anchor from "npm:markdown-it-anchor@9.2.1";
 import { figure } from "npm:@mdit/plugin-figure@0.22.2";
 import { format, formatISO } from "npm:date-fns@4.1.0";
 import { Page } from "lume/core/file.ts";
@@ -27,7 +28,18 @@ const lumeOptions = {
 };
 
 const markdown = {
-  plugins: [[figure, { focusable: false }]],
+  plugins: [
+    [figure, { focusable: false }],
+    [anchor, {
+      permalink: anchor.permalink.linkInsideHeader({  
+        symbol: `
+          <span class="visually-hidden">Jump to heading</span>
+          <span aria-hidden="true">#</span>
+        `,
+        class: 'anchor'
+      })
+    }]
+  ],
 };
 
 const site = lume(lumeOptions, { markdown });

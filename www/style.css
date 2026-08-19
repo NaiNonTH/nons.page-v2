@@ -277,3 +277,27 @@ footer,
 .v-middle {
     vertical-align: middle;
 }
+
+.visually-hidden {
+    position: absolute;
+    visibility: hidden;
+    pointer-events: none;
+}
+
+h1 .anchor,
+h2 .anchor,
+h3 .anchor,
+h4 .anchor,
+h5 .anchor,
+h6 .anchor {
+  text-decoration: none;
+}
+
+h1:not(:hover) .anchor,
+h2:not(:hover) .anchor,
+h3:not(:hover) .anchor,
+h4:not(:hover) .anchor,
+h5:not(:hover) .anchor,
+h6:not(:hover) .anchor {
+  opacity: 0;
+}
