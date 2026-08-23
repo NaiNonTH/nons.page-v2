@@ -8,7 +8,7 @@ scripts:
 
 **Note**: This site info only reloads on a new browser session. Once it's loaded on the current session, it will be cached using `sessionStorage`.
 
-<dl class="row" id="site-info">
+<dl class="row" id="site-info-dl">
   <div>
     <dt>Updates</dt>
     <dd data-name="updates"><i class="shh">loading...</i></dd>

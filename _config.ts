@@ -31,7 +31,7 @@ const markdown = {
   plugins: [
     [figure, { focusable: false }],
     [anchor, {
-      permalink: anchor.permalink.linkInsideHeader({  
+      permalink: anchor.permalink.linkInsideHeader({
         symbol: `
           <span class="visually-hidden">Jump to heading</span>
           <span aria-hidden="true">#</span>
