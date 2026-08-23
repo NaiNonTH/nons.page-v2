@@ -16,7 +16,6 @@
 
 	function displayOutput(siteInfo) {
 		const siteInfoOutput = document.getElementById('site-info-dl');
-		console.log(siteInfoOutput)
 
 		for (const key in siteInfo) {
 			const element = siteInfoOutput.querySelector(`[data-name=${key}]`);
