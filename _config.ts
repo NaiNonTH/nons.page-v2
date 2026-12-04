@@ -46,6 +46,8 @@ const site = lume(lumeOptions, { markdown });
 
 site.add([".css", ".js", ".png", ".jpg", ".webp", ".svg", ".ico"]);
 
+const PRODUCTION = Deno.env.get('LUME_LIVE_RELOAD') !== 'true';
+
 const now = new Date();
 
 const nowAsTime = now.getTime();
@@ -90,7 +92,10 @@ site.use(
     },
   }),
 );
-site.use(minify_html());
+
+if (PRODUCTION)
+  site.use(minify_html());
+
 site.use(
   filter_pages({
     fn: (page: Page) => {
@@ -100,7 +105,7 @@ site.use(
   }),
 );
 
-if (Deno.env.get('LUME_LIVE_RELOAD') !== 'true') {
+if (PRODUCTION) {
   site.use(cacheBusting({
     attribute: 'rel="stylesheet"',
     hashLength: 8,
